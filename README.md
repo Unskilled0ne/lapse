@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `lapse` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # lapse
 
 **JWT expiry enforced — an expired token proven rejected both ways in CI.**
